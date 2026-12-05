@@ -55,6 +55,24 @@ return [
     // Admin password para sa /admin (ilagay sa .env -> ADMIN_PASSWORD)
     'admin_password' => env('ADMIN_PASSWORD'),
 
+    // 'groom_parents' => [
+    //     'father' => 'Mr. Anacleto Esguerra',
+    //     'mother' => 'Mrs. Marina Esguerra',
+    // ],
+
+
+     'grooms_parents' => [
+        ['role' => 'Groom\'s Father',     'names' => ['Mr. Anacleto Esguerra']],
+        ['role' => 'Groom\'s Mother', 'names' => ['Mrs. Marina Esguerra']],
+    ],
+
+      'bride_parents' => [
+        ['role' => 'Bride\'s Father',     'names' => ['Mr. Victoria Tapero']],
+        ['role' => 'Bride\'s Mother', 'names' => ['Mrs. Nenita Tapero']],
+    ],
+
+
+
     'principal_sponsors' => [
         ['Mr. Eduardo Ocampo', 'Mrs. Hazel Ocampo'],
         ['Mr. Melson Manalo', 'Mrs. Mary Ann Manalo'],

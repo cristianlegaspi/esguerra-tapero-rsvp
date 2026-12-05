@@ -126,6 +126,18 @@
         <p class="sub">The people who stand with us</p>
     </div>
 
+       <div class="roles duo reveal">
+        @foreach ($w['grooms_parents'] as $g)
+            <div class="role"><h4>{{ $g['role'] }}</h4>@foreach ($g['names'] as $n)<p>{{ $n }}</p>@endforeach</div>
+        @endforeach
+    </div>
+
+     <div class="roles duo reveal">
+        @foreach ($w['bride_parents'] as $g)
+            <div class="role"><h4>{{ $g['role'] }}</h4>@foreach ($g['names'] as $n)<p>{{ $n }}</p>@endforeach</div>
+        @endforeach
+    </div>
+
     <h3 class="group reveal"><span>Principal Sponsors</span></h3>
     <ul class="pairs reveal">
         @foreach ($w['principal_sponsors'] as [$a, $b])
@@ -141,6 +153,8 @@
             <div class="role"><h4>{{ $g['role'] }}</h4>@foreach ($g['names'] as $n)<p>{{ $n }}</p>@endforeach</div>
         @endforeach
     </div>
+
+   
 
     <h3 class="group reveal"><span>Secondary Sponsors</span></h3>
     <div class="roles trio reveal">
