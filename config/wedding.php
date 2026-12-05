@@ -42,11 +42,10 @@ return [
     ],
         // ---------- Send a Gift (QR codes) ----------
     // Burahin ang buong 'gifts' array kung ayaw mong ipakita ang section.
-    'gift_note' => 'Your presence at our wedding is already a blessing to us. Should you wish to bless us further, a monetary gift would be sincerely appreciated.',
     'gifts' => [
-        ['bank' => 'GCash', 'qr' => 'images/gcash.jpg'],
-        ['bank' => 'China Bank','qr' => 'images/china.jpeg'],
-    ],
+    ['bank' => 'GCash', 'name' => 'Jeric Esguerra', 'number' => '09480314711', 'qr' => 'images/gcash.jpg'],
+    ['bank' => 'China Bank', 'name' => 'Maria Fe Tapero', 'number' => '1573-0205-2278','qr' => 'images/china.jpeg'],
+],
 
     'rsvp' => [
         'max_party' => 5,                       // pinakamaraming bisita kada RSVP (kasama ang sumasagot)
@@ -71,6 +70,7 @@ return [
         ['Mr. Alfonzo Panaligan', 'Mrs. Noime Panaligan'],
         ['Mr. Edwin Pagkaliwangan', 'Mrs. Gerly Pagkaliwangan'],
         ['Mr. Marco Batingan', 'Mrs. Mildes Batingan'],
+        ['Mr. Gerald De Chavez', 'Mrs. Joanne L. De Chavez'],
     ],
 
     'principals' => [

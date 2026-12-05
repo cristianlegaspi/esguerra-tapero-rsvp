@@ -206,18 +206,29 @@
     </div>
 
     <div class="gifts reveal">
-        @foreach ($w['gifts'] as $g)
-            <article class="gift">
-                <h3>{{ $g['bank'] }}</h3>
-              
-                <p class="gift-label">Account number</p>
-                
-                
-                @if (!empty($g['qr']) && file_exists(public_path($g['qr'])))
-                    <div class="gift-qr"><img src="{{ asset($g['qr']) }}" alt="{{ $g['bank'] }} QR code loading="lazy"></div>
-                @endif
-            </article>
-        @endforeach
+       @foreach ($w['gifts'] as $g)
+    <article class="gift">
+        <h3>{{ $g['bank'] }}</h3>
+
+        @if (!empty($g['number']))
+            <p class="gift-label">Account number</p>
+            <p class="gift-value">{{ $g['number'] }}</p>
+        @endif
+
+        @if (!empty($g['name']))
+            <p class="gift-label">Account name</p>
+            <p class="gift-value">{{ $g['name'] }}</p>
+        @endif
+
+        @if (!empty($g['number']))
+            <button type="button" class="copy-btn" data-copy="{{ $g['number'] }}">Copy number</button>
+        @endif
+
+        @if (!empty($g['qr']) && file_exists(public_path($g['qr'])))
+            <div class="gift-qr"><img src="{{ asset($g['qr']) }}" alt="{{ $g['bank'] }} QR code" loading="lazy"></div>
+        @endif
+    </article>
+@endforeach
     </div>
 </section>
 @endif
