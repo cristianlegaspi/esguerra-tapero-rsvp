@@ -48,7 +48,7 @@ return [
 ],
 
     'rsvp' => [
-        'max_party' => 5,                       // pinakamaraming bisita kada RSVP (kasama ang sumasagot)
+        'max_party' => 1,                       // pinakamaraming bisita kada RSVP (kasama ang sumasagot)
         'deadline'  => env('RSVP_DEADLINE'),    // hal. 2026-12-15 (optional). Kapag lampas, sarado na ang form.
     ],
 
