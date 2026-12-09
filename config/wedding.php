@@ -67,7 +67,7 @@ return [
     ],
 
       'bride_parents' => [
-        ['role' => 'Bride\'s Father',     'names' => ['Mr. Victoria Tapero']],
+        ['role' => 'Bride\'s Father',     'names' => ['Mr. Victorio Tapero']],
         ['role' => 'Bride\'s Mother', 'names' => ['Mrs. Nenita Tapero']],
     ],
 
